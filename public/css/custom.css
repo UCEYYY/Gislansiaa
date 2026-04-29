@@ -1,0 +1,162 @@
+/* Custom CSS for GIS Lansia - Extracted from inline styles */
+
+/* Badge Status Colors */
+.badge-dikonfirmasi {
+    background: rgba(25, 135, 84, .2) !important;
+    color: #4ade80 !important;
+}
+
+.badge-menunggu {
+    background: rgba(13, 110, 253, .2) !important;
+    color: #60a5fa !important;
+}
+
+.badge-ditolak {
+    background: rgba(220, 53, 69, .2) !important;
+    color: #f87171 !important;
+}
+
+.badge-meninggal {
+    background: rgba(108, 117, 125, .2) !important;
+    color: #94a3b8 !important;
+}
+
+.badge-geo {
+    background: rgba(13, 110, 253, .2) !important;
+    color: #60a5fa !important;
+}
+
+/* Action Buttons */
+.btn-action-primary {
+    background: rgba(13, 110, 253, .2) !important;
+    color: #60a5fa !important;
+    border: none !important;
+}
+
+.btn-action-warning {
+    background: rgba(255, 193, 7, .15) !important;
+    color: #fbbf24 !important;
+    border: none !important;
+}
+
+.btn-action-danger {
+    background: rgba(220, 53, 69, .15) !important;
+    color: #f87171 !important;
+    border: none !important;
+}
+
+.btn-action-secondary {
+    background: rgba(108, 117, 125, .2) !important;
+    color: #94a3b8 !important;
+    border: none !important;
+}
+
+/* Text Utilities */
+.text-muted-sm {
+    color: #6c8a9e !important;
+    font-size: 13px !important;
+}
+
+.text-title {
+    font-weight: 600 !important;
+    color: #0f172a !important;
+}
+
+.nik-text {
+    font-family: monospace !important;
+    font-size: 12px !important;
+}
+
+.section-title {
+    color: #198754 !important;
+}
+
+/* Nav Breadcrumb */
+.nav-breadcrumb {
+    font-size: 13px !important;
+    margin-bottom: 20px !important;
+}
+
+.nav-breadcrumb a {
+    color: #6c8a9e !important;
+    text-decoration: none !important;
+}
+
+.nav-breadcrumb a:hover {
+    color: #4ade80 !important;
+}
+
+/* Card Headers */
+.card-header-icon {
+    color: #198754 !important;
+}
+
+/* Table No Data */
+.no-data {
+    color: #4a6070 !important;
+}
+
+/* Pagination Info */
+.pagination-info {
+    font-size: 13px !important;
+    color: #6c8a9e !important;
+}
+
+/* Dropdown Verify */
+.dropdown-verify {
+    background: #1e2a3a !important;
+    border: 1px solid #2a3a50 !important;
+}
+
+.dropdown-item-custom {
+    color: #cdd9e5 !important;
+    font-size: 13px !important;
+}
+
+/* Responsive Map */
+.map-container {
+    height: 420px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+@media (max-width: 768px) {
+    .map-container {
+        height: 300px;
+    }
+}
+
+/* Mobile Sidebar Toggle */
+.sidebar-toggle {
+    display: none;
+}
+
+@media (max-width: 992px) {
+    .sidebar-toggle {
+        display: block !important;
+    }
+
+    .sidebar {
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+    }
+
+    .sidebar.open {
+        transform: translateX(0);
+    }
+
+    .main-content {
+        margin-left: 0 !important;
+    }
+}
+
+/* Loading Spinner */
+.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.spinner-border-sm-custom {
+    width: 1rem;
+    height: 1rem;
+}
